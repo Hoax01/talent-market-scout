@@ -1,0 +1,26 @@
+{
+  "mode": "real-data-snapshot",
+  "exported_at": "2026-12-11T19:54:22.204558+00:00",
+  "request": {
+    "role": "Data Analyst",
+    "location": "London",
+    "country": "gb",
+    "details": ""
+  },
+  "original_request": "Data Analyst, London, United Kingdom",
+  "plan": {
+    "titles": [
+      "Data Analyst",
+      "Junior Data Analyst",
+      "Business Data Analyst"
+    ],
+    "location": "London",
+    "days": 30,
+    "target": 50
+  },
+  "fetch_rounds": 1,
+  "notes": [
+    "Real records from the previously verified live London run. Brief recomputed locally for the final schema; no new API calls.",
+    "Original run used one Adzuna request. The one-request budget prevented additional title searches; sample target was not reached."
+  ]
+}

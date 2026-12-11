@@ -1,0 +1,143 @@
+{
+  "summary": "Analysed 11 unique postings for Data Analyst in London. The sample describes advertised demand; candidate supply and time-to-hire were not measured.",
+  "insights": [
+    {
+      "finding": "11 unique postings sampled; this is not the total market.",
+      "confidence": "Low",
+      "postings": 11,
+      "evidence_ids": [
+        "5999891191",
+        "5999342513",
+        "5999331954",
+        "5998043809",
+        "5997893196",
+        "5997892610",
+        "5997279951",
+        "5996803613",
+        "5996339439",
+        "5995846716",
+        "5995843793"
+      ]
+    },
+    {
+      "finding": "11 of 11 sampled postings were created in the last seven days; unknown dates are excluded from this count.",
+      "confidence": "Low",
+      "postings": 11,
+      "evidence_ids": [
+        "5999891191",
+        "5999342513",
+        "5999331954",
+        "5998043809",
+        "5997893196",
+        "5997892610",
+        "5997279951",
+        "5996803613",
+        "5996339439",
+        "5995846716",
+        "5995843793"
+      ]
+    },
+    {
+      "finding": "Profectus Recruitment: 1 sampled postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "5999891191"
+      ]
+    },
+    {
+      "finding": "Motorway: 1 sampled postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "5999342513"
+      ]
+    },
+    {
+      "finding": "WPP: 1 sampled postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "5999331954"
+      ]
+    },
+    {
+      "finding": "Median disclosed salary midpoint: GBP 49,658/year; coverage 55%.",
+      "confidence": "Low",
+      "postings": 6,
+      "evidence_ids": [
+        "5999891191",
+        "5998043809",
+        "5997892610",
+        "5996803613",
+        "5996339439",
+        "5995843793"
+      ]
+    },
+    {
+      "finding": "data analysis appears in 2 postings.",
+      "confidence": "Low",
+      "postings": 2,
+      "evidence_ids": [
+        "5996339439",
+        "5997893196"
+      ]
+    },
+    {
+      "finding": "Excel appears in 1 postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    },
+    {
+      "finding": "SQL appears in 1 postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    },
+    {
+      "finding": "data discovery appears in 1 postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "5997893196"
+      ]
+    },
+    {
+      "finding": "data modelling appears in 1 postings.",
+      "confidence": "Low",
+      "postings": 1,
+      "evidence_ids": [
+        "5997892610"
+      ]
+    }
+  ],
+  "recommendations": {
+    "title": "Data Analyst",
+    "salary_band": "GBP 47,954\u201383,750 annually (observed midpoint IQR)",
+    "skills": [
+      "data analysis",
+      "Excel",
+      "SQL",
+      "data discovery",
+      "data modelling"
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "outlook_reason": "Provisional or inconclusive demand evidence; candidate supply and actual hiring difficulty are unmeasured.",
+  "run_notes": [
+    "Real records from the previously verified live London run. Brief recomputed locally for the final schema; no new API calls.",
+    "Original run used one Adzuna request. The one-request budget prevented additional title searches; sample target was not reached.",
+    "Questions and answers: []",
+    "Postings analysed: 11; fetch rounds: 1; plan: {\"titles\": [\"Data Analyst\", \"Junior Data Analyst\", \"Business Data Analyst\"], \"location\": \"London\", \"days\": 30, \"target\": 50}",
+    "Confidence: High >=50 supporting postings, Medium 15\u201349, Low <15. Sample size is not proof of representativeness.",
+    "Salary statistics use midpoints of complete disclosed ranges; predicted/invalid salaries excluded; hourly assumes 2,080 hours/year.",
+    "Descriptions may be truncated. Currency conversion is not performed.",
+    "Salary bands are directional sample estimates; validate with the client before using them in a job offer.",
+    "Source: The Adzuna API (https://www.adzuna.co.uk/) for live runs; offline demos use synthetic fixtures."
+  ]
+}
