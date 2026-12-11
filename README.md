@@ -74,7 +74,7 @@ State fields: `raw` original request; `request` parsed role/location/country/det
 
 The `samples/clear` and `samples/ambiguous` directories contain **real-data sample briefs**, each with JSON, Markdown, evidence, run metadata and question/answer history. The clear sample preserves the first verified London run's records and LLM skill evidence, with final statistics recomputed without a new API call. The ambiguous sample captures the live graph's interrupt/resume using a documented scripted answer. The original first-run archive is retained locally outside Git/submission packaging. The sidebar reopens saved briefs without API calls. Offline fixtures are generated separately as `samples/demo-*`.
 
-Both real scenarios together used **two Adzuna HTTP requests**. London has 11 relevant postings/6 usable salary ranges; Austin has 8/4. Confidence is Low on these thin samples. Nineteen automated tests pass without credentials or network. GitHub Actions runs them on push and pull request. See `VALIDATION.md` for checks and `SUBMISSION.md` for publishing and recording steps. No repository has been published or paid service enabled; the confidential assessment PDF is excluded.
+Both real scenarios together used **two Adzuna HTTP requests**. London has 11 relevant postings/6 usable salary ranges; Austin has 8/4. Confidence is Low on these thin samples. Nineteen automated tests pass without credentials or network, including on GitHub Actions. See `VALIDATION.md` for checks and `SUBMISSION.md` for the remaining recording step. Public repository: https://github.com/Hoax01/talent-market-scout. No paid service was enabled; the confidential assessment PDF is excluded.
 
 See `WRITEUP.md` and `DEMO.md` for the architecture explanation and recording outline.
 
@@ -91,6 +91,6 @@ See `WRITEUP.md` and `DEMO.md` for the architecture explanation and recording ou
 | More than 200 records | 100-record batches; tests exercise 250 |
 | Structured JSON and Markdown | Pydantic `Brief`, `scout/exports.py`, `scout/render.py` |
 | Errors and messy data | API/model fallbacks, empty samples, finite salary checks, regression tests |
-| UI and deliverables | Included; personal walkthrough recording and public GitHub publication remain handoff steps |
+| UI and deliverables | Included and published on GitHub; personal walkthrough recording remains a handoff step |
 
 Parallel Send analysis, long-term memory, deployment and a second approval pause are optional extras and are not implemented.

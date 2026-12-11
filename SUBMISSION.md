@@ -1,5 +1,11 @@
 # Submission handoff
 
+**Published repository:** https://github.com/Hoax01/talent-market-scout
+
+**Write-up link:** https://github.com/Hoax01/talent-market-scout/blob/main/WRITEUP.md
+
+The repository is public and GitHub Actions has passed. The remaining step is your personal walkthrough recording. Publishing instructions below are retained for reference; the repository is already published.
+
 ## Deliverables
 
 - Public GitHub repository: publish this project folder after reviewing it.
@@ -37,8 +43,8 @@ Hello,
 
 Please find my Talent Market Scout assessment submission below:
 
-- Public repository: [insert your repository URL]
-- One-page write-up: [insert the public repository's WRITEUP.md URL]
+- Public repository: https://github.com/Hoax01/talent-market-scout
+- One-page write-up: https://github.com/Hoax01/talent-market-scout/blob/main/WRITEUP.md
 - 2–3 minute walkthrough: [insert your recording URL]
 
 The repository includes setup instructions, two traceable real-data sample runs, an offline demonstration mode and automated tests. Jobs API requests are bounded and cached to respect the small evaluation quota. The write-up explains the graph, human clarification flow, failure handling and limitations.
@@ -47,4 +53,4 @@ Thank you.
 
 ## Remaining personal steps
 
-Public publishing and your personal walkthrough recording cannot be replaced by local files. No submission has been sent, no GitHub repository has been published and no video link has been invented. Optional deployment, parallel Send analysis and long-term preference memory are intentionally omitted to keep the core understandable and reliable.
+The GitHub repository is published. Your personal walkthrough recording remains to be completed. No submission has been sent and no video link has been invented. Optional deployment, parallel Send analysis and long-term preference memory are intentionally omitted to keep the core understandable and reliable.
