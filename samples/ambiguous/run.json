@@ -1,0 +1,28 @@
+{
+  "mode": "live-scripted-clarification",
+  "exported_at": "2026-12-11T19:54:37.016845+00:00",
+  "request": {
+    "role": "Software Engineer",
+    "location": "Austin, Texas",
+    "country": "us",
+    "details": ""
+  },
+  "original_request": "Engineer, Texas",
+  "plan": {
+    "titles": [
+      "Software Engineer",
+      "Software Developer",
+      "Backend Engineer"
+    ],
+    "location": "Austin, Texas",
+    "days": 30,
+    "target": 50
+  },
+  "fetch_rounds": 1,
+  "notes": [
+    "Adzuna request budget reached; no additional HTTP request was sent.",
+    "Adzuna request budget reached; no additional HTTP request was sent.",
+    "Sample target was not reached after bounded search; conclusions are limited.",
+    "Sample runner supplied a scripted clarification answer to demonstrate actual interrupt/resume; this is not a recording of a user conversation."
+  ]
+}

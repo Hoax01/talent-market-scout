@@ -1,0 +1,12 @@
+{
+  "questions": [
+    "Could you please specify the engineering discipline (e.g., Software, Mechanical, Civil)?"
+  ],
+  "request": {
+    "role": "Engineer",
+    "location": "Texas",
+    "country": "us",
+    "details": ""
+  },
+  "hint": "Return role, location, country and optional details."
+}
